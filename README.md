@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/zx9xylzxw54i1.gif?t=1795888760" width="400" />
+  <img src="https://i.redd.it/ovr012qixu3i1.png?t=1795908958" width="400" />
   <br />
-  <sub><i>"Kindred of my car."</i></sub>
+  <sub><i>"my friend is such a jokester"</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1795888760" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1795908958" />
 </div>
 <!-- QUOTE_END -->
 
