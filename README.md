@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/nn4c1qsnxe4i1.gif?t=1796072076" width="400" />
+  <img src="https://i.redd.it/3ykinhrfgw4i1.png?t=1796120816" width="400" />
   <br />
-  <sub><i>"I lowkey feel bad for them"</i></sub>
+  <sub><i>"Proof that good engineering &amp; good maintenance go a long way."</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1796072076" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1796120816" />
 </div>
 <!-- QUOTE_END -->
 
