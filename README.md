@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/49m4s501p65i1.png?t=1796410055" width="400" />
+  <img src="https://i.redd.it/2q4h6yir6m5i1.png?t=1796437106" width="400" />
   <br />
-  <sub><i>"RIP Legend"</i></sub>
+  <sub><i>"The State of Social Platforms in 2026"</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1796410055" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1796437106" />
 </div>
 <!-- QUOTE_END -->
 
