@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/i0nsp1184w5i1.png?t=1796612579" width="400" />
+  <img src="https://i.redd.it/sij1770k0y5i1.png?t=1796654878" width="400" />
   <br />
-  <sub><i>"a parents dream come true"</i></sub>
+  <sub><i>"And we'll still be talking about it 4000 years from now"</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1796612579" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1796654878" />
 </div>
 <!-- QUOTE_END -->
 
