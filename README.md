@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/y6mwpsk1465i1.png?t=1796887437" width="400" />
+  <img src="https://i.redd.it/j9g2hnxbjj5i1.gif?t=1796951586" width="400" />
   <br />
-  <sub><i>"eBay sellers be like"</i></sub>
+  <sub><i>"Please help me"</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1796887437" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1796951586" />
 </div>
 <!-- QUOTE_END -->
 
