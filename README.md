@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/i84ke1mo2t7i1.png?t=1797427417" width="400" />
+  <img src="https://i.redd.it/tfla4a20oj7i1.png?t=1797458675" width="400" />
   <br />
-  <sub><i>"But seriously, why does X hate fun?"</i></sub>
+  <sub><i>"me_irl"</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1797427417" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1797458675" />
 </div>
 <!-- QUOTE_END -->
 
