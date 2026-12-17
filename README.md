@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/w5792k3nm48i1.png?t=1797533465" width="400" />
+  <img src="https://i.redd.it/hmzlu72txu6i1.gif?t=1797549811" width="400" />
   <br />
-  <sub><i>"Chain smoker"</i></sub>
+  <sub><i>"Nicky Hilton's 9/11"</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1797533465" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1797549811" />
 </div>
 <!-- QUOTE_END -->
 
