@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/a1fykwv10w7i1.png?t=1797567854" width="400" />
+  <img src="https://i.redd.it/s315sz02l48i1.png?t=1797595753" width="400" />
   <br />
-  <sub><i>"I'm sure it will make no mistakes"</i></sub>
+  <sub><i>"Sociologists doing sociology"</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1797567854" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1797595753" />
 </div>
 <!-- QUOTE_END -->
 
