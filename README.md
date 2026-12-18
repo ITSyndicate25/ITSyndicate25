@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/hmzlu72txu6i1.gif?t=1797549811" width="400" />
+  <img src="https://i.redd.it/a1fykwv10w7i1.png?t=1797567854" width="400" />
   <br />
-  <sub><i>"Nicky Hilton's 9/11"</i></sub>
+  <sub><i>"I'm sure it will make no mistakes"</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1797549811" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1797567854" />
 </div>
 <!-- QUOTE_END -->
 
