@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/i3u9volzqg8i1.png?t=1797713876" width="400" />
+  <img src="https://i.redd.it/davv4g8pdl8i1.png?t=1797726753" width="400" />
   <br />
-  <sub><i>"I know some of you mfs wouldn't mind being princess carried by a gym girl."</i></sub>
+  <sub><i>"Dumpsday"</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1797713876" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1797726753" />
 </div>
 <!-- QUOTE_END -->
 
