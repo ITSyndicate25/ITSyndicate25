@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/ygtvq1lcel8i1.png?t=1797808143" width="400" />
+  <img src="https://i.redd.it/jt8ek0ji3q8i1.png?t=1797827519" width="400" />
   <br />
-  <sub><i>"me_irl"</i></sub>
+  <sub><i>"Toronto men's sport teams' year in review 2026"</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1797808143" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1797827519" />
 </div>
 <!-- QUOTE_END -->
 
