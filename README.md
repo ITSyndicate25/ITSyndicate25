@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/0s35ps92yw8i1.gif?t=1797893499" width="400" />
+  <img src="https://i.redd.it/6no5gmkfaz8i1.png?t=1797918771" width="400" />
   <br />
-  <sub><i>"me_irl"</i></sub>
+  <sub><i>"Did you know?"</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1797893499" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1797918771" />
 </div>
 <!-- QUOTE_END -->
 
