@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/6nfm0c1k529i1.png?t=1797970482" width="400" />
+  <img src="https://i.redd.it/0s35ps92yw8i1.gif?t=1797991131" width="400" />
   <br />
-  <sub><i>"Doomsday memes are getting out of hand 😭😭"</i></sub>
+  <sub><i>"me_irl"</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1797970482" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1797991131" />
 </div>
 <!-- QUOTE_END -->
 
