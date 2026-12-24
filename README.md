@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/dvwe4sl1kd9i1.gif?t=1798065553" width="400" />
+  <img src="https://i.redd.it/4smugfxo159i1.png?t=1798089365" width="400" />
   <br />
-  <sub><i>"Take me back"</i></sub>
+  <sub><i>"Merry Christmas"</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1798065553" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1798089365" />
 </div>
 <!-- QUOTE_END -->
 
