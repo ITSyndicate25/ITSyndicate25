@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/vzg2rpdi5l9i1.gif?t=1798204508" width="400" />
+  <img src="https://i.redd.it/kbt6l2kske8i1.png?t=1798227391" width="400" />
   <br />
-  <sub><i>"Come here you little shit."</i></sub>
+  <sub><i>"Double standards"</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1798204508" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1798227391" />
 </div>
 <!-- QUOTE_END -->
 
