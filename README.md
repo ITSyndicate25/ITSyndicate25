@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/xsgq0rcuph9i1.png?t=1798177091" width="400" />
+  <img src="https://i.redd.it/vzg2rpdi5l9i1.gif?t=1798204508" width="400" />
   <br />
-  <sub><i>"That side eye 😭😭"</i></sub>
+  <sub><i>"Come here you little shit."</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1798177091" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1798204508" />
 </div>
 <!-- QUOTE_END -->
 
