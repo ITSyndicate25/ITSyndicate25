@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/kbt6l2kske8i1.png?t=1798227391" width="400" />
+  <img src="https://i.redd.it/dznsg9m13p9i1.png?t=1798242285" width="400" />
   <br />
-  <sub><i>"Double standards"</i></sub>
+  <sub><i>"On The First Day Of Christmas My True Crush Gave To Me..."</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1798227391" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1798242285" />
 </div>
 <!-- QUOTE_END -->
 
