@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/8d8kufngsq8i1.png?t=1798156633" width="400" />
+  <img src="https://i.redd.it/xsgq0rcuph9i1.png?t=1798177091" width="400" />
   <br />
-  <sub><i>"They are the only slaves people are okay with if you think about it"</i></sub>
+  <sub><i>"That side eye 😭😭"</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1798156633" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1798177091" />
 </div>
 <!-- QUOTE_END -->
 
