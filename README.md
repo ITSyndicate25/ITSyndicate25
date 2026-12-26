@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/0epnm6lknu9i1.png?t=1798288573" width="400" />
+  <img src="https://i.redd.it/xh12l197379i1.png?t=1798310391" width="400" />
   <br />
-  <sub><i>"*Stares in absolute disgust*"</i></sub>
+  <sub><i>"Staying warm in winter"</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1798288573" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1798310391" />
 </div>
 <!-- QUOTE_END -->
 
