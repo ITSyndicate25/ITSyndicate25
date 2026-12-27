@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/xh12l197379i1.png?t=1798397028" width="400" />
+  <img src="https://i.redd.it/4k6jewxc3y8i1.png?t=1798414308" width="400" />
   <br />
-  <sub><i>"Staying warm in winter"</i></sub>
+  <sub><i>"pord (adj.): Having or related to a third temperature distinct from hot and cold."</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1798397028" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1798414308" />
 </div>
 <!-- QUOTE_END -->
 
