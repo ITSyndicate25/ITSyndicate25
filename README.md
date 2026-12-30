@@ -81,9 +81,9 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- MEME_START -->
 <div align="center">
-  <img src="https://i.redd.it/7acamm73kkai1.png?t=1798638498" width="400" />
+  <img src="https://i.redd.it/sbbsvi00agai1.png?t=1798662901" width="400" />
   <br />
-  <sub><i>"Absolute lavatory"</i></sub>
+  <sub><i>""Please let me play""</i></sub>
 </div>
 <!-- MEME_END -->
 
@@ -95,7 +95,7 @@ I'm an **IT Software Developer** based in the Philippines. I build and maintain 
 
 <!-- QUOTE_START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1798638498" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&cb=1798662901" />
 </div>
 <!-- QUOTE_END -->
 
